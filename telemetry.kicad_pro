@@ -732,17 +732,13 @@
         "uuid": "da5af672-ed01-447c-a04e-2f8fc75a23d3"
       }
     ],
-    "used_designators": "#GND3,#GND7-15,#U$7,#U$11-19,C15-20,FID1-2,JP1-3,R1,R7,R19,R21-24,U$1-2,X1-3",
+    "used_designators": "#GND3,#GND7-15,#PWR11,#PWR25,#U$7,#U$11-19,C15-20,FID1-2,JP1-3,R1,R7,R19,R21-24,U$1-2,X1-3,sd_card_9pinr1-2",
     "variants": []
   },
   "sheets": [
     [
       "da5af672-ed01-447c-a04e-2f8fc75a23d3",
       "telemetry"
-    ],
-    [
-      "2277ee3c-0f20-4980-a6dc-3a98eddc1ba7",
-      "Sd card"
     ]
   ],
   "text_variables": {},
