@@ -31,3 +31,6 @@ fp-info-cache
 
 # Generated Files Dir
 .DS_Store
+
+#history
+.history/

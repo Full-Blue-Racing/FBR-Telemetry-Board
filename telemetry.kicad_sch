@@ -5,1662 +5,6 @@
 	(uuid "da5af672-ed01-447c-a04e-2f8fc75a23d3")
 	(paper "A3")
 	(lib_symbols
-		(symbol "Adafruit SDIO microSD-eagle-import:3.3V"
-			(power global)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at -1.524 1.016 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.0795)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "3.3V Supply"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "3.3V_1_0"
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy 0 0)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 0 -2.54 90)
-					(length 2.54)
-					(name "3.3V"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Adafruit SDIO microSD-eagle-import:CAP_CERAMIC0603_NO"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at -2.29 1.25 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 2.3 1.25 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Adafruit SDIO microSD:0603-NO"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Ceramic Capacitors\n\nFor new designs, use the packages preceded by an '_' character since they are more reliable:\n\nThe following footprints should be used on most boards:\n\n• _0402 - Standard footprint for regular board layouts\n• _0603 - Standard footprint for regular board layouts\n• _0805 - Standard footprint for regular board layouts\n• _1206 - Standard footprint for regular board layouts\n\nFor extremely tight-pitch boards where space is at a premium, the following 'micro-pitch' footprints can be used (smaller pads, no silkscreen outline, etc.):\n\n• _0402MP - Micro-pitch footprint for very dense/compact boards\n• _0603MP - Micro-pitch footprint for very dense/compact boards\n• _0805MP - Micro-pitch footprint for very dense/compact boards\n• _1206MP - Micro-pitch footprint for very dense/compact boards"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CAP_CERAMIC0603_NO_1_0"
-				(rectangle
-					(start -1.27 1.524)
-					(end 1.27 2.032)
-					(stroke
-						(width -0.0001)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -1.27 0.508)
-					(end 1.27 1.016)
-					(stroke
-						(width -0.0001)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0 1.778)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0.762) (xy 0 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 5.08 270)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Adafruit SDIO microSD-eagle-import:CAP_CERAMIC0805-NOOUTLINE"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at -2.29 1.25 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 2.3 1.25 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Adafruit SDIO microSD:0805-NO"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Ceramic Capacitors\n\nFor new designs, use the packages preceded by an '_' character since they are more reliable:\n\nThe following footprints should be used on most boards:\n\n• _0402 - Standard footprint for regular board layouts\n• _0603 - Standard footprint for regular board layouts\n• _0805 - Standard footprint for regular board layouts\n• _1206 - Standard footprint for regular board layouts\n\nFor extremely tight-pitch boards where space is at a premium, the following 'micro-pitch' footprints can be used (smaller pads, no silkscreen outline, etc.):\n\n• _0402MP - Micro-pitch footprint for very dense/compact boards\n• _0603MP - Micro-pitch footprint for very dense/compact boards\n• _0805MP - Micro-pitch footprint for very dense/compact boards\n• _1206MP - Micro-pitch footprint for very dense/compact boards"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CAP_CERAMIC0805-NOOUTLINE_1_0"
-				(rectangle
-					(start -1.27 1.524)
-					(end 1.27 2.032)
-					(stroke
-						(width -0.0001)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -1.27 0.508)
-					(end 1.27 1.016)
-					(stroke
-						(width -0.0001)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0 1.778)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0.762) (xy 0 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 5.08 270)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Adafruit SDIO microSD-eagle-import:GND"
-			(power global)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#GND"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at -2.54 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "SUPPLY SYMBOL"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "GND_1_0"
-				(polyline
-					(pts
-						(xy -1.905 0) (xy 1.905 0)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 0 2.54 270)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Adafruit SDIO microSD-eagle-import:HEADER-1X970MIL"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "JP"
-				(at -6.35 13.335 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" ""
-				(at -6.35 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "Adafruit SDIO microSD:1X09_ROUND_70"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "PIN HEADER"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "HEADER-1X970MIL_1_0"
-				(polyline
-					(pts
-						(xy -6.35 12.7) (xy -6.35 -12.7)
-					)
-					(stroke
-						(width 0.4064)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -6.35 -12.7) (xy 1.27 -12.7)
-					)
-					(stroke
-						(width 0.4064)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 12.7) (xy -6.35 12.7)
-					)
-					(stroke
-						(width 0.4064)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -12.7) (xy 1.27 12.7)
-					)
-					(stroke
-						(width 0.4064)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive inverted
-					(at -2.54 10.16 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin passive inverted
-					(at -2.54 7.62 0)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin passive inverted
-					(at -2.54 5.08 0)
-					(length 2.54)
-					(name "3"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin passive inverted
-					(at -2.54 2.54 0)
-					(length 2.54)
-					(name "4"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin passive inverted
-					(at -2.54 0 0)
-					(length 2.54)
-					(name "5"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin passive inverted
-					(at -2.54 -2.54 0)
-					(length 2.54)
-					(name "6"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin passive inverted
-					(at -2.54 -5.08 0)
-					(length 2.54)
-					(name "7"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin passive inverted
-					(at -2.54 -7.62 0)
-					(length 2.54)
-					(name "8"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin passive inverted
-					(at -2.54 -10.16 0)
-					(length 2.54)
-					(name "9"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Adafruit SDIO microSD-eagle-import:MICROSD"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "X"
-				(at -12.7 22.606 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.0795)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" ""
-				(at -12.7 20.828 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.0795)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "Adafruit SDIO microSD:MICROSD"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "MicroSD/Transflash Card Holder with SPI pinout\n\n3M: 2908-05WB-MG4UConnector: 19656\n\nFootprint courtesy: Adafruit Industries"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MICROSD_1_0"
-				(polyline
-					(pts
-						(xy -12.7 20.32) (xy -12.7 -22.86)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -12.7 -22.86) (xy -2.54 -22.86)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -22.86) (xy 0 -25.4)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -25.4) (xy 2.54 -25.4)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -22.86) (xy 5.08 -22.86)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -25.4) (xy 2.54 -22.86)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -22.86) (xy 5.08 -25.4)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -25.4) (xy 12.7 -25.4)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 12.7 20.32) (xy -12.7 20.32)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 12.7 -25.4) (xy 12.7 20.32)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(text "SD & MMC"
-					(at -5.08 -10.16 0)
-					(effects
-						(font
-							(size 2.1844 1.8567)
-						)
-						(justify left bottom)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 -5.08 0)
-					(length 2.54)
-					(name "DAT2"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -15.24 0 0)
-					(length 2.54)
-					(name "CS"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -15.24 5.08 0)
-					(length 2.54)
-					(name "DATA_IN"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -15.24 -10.16 0)
-					(length 2.54)
-					(name "SD_VDD"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -15.24 2.54 0)
-					(length 2.54)
-					(name "SCLK"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -15.24 -12.7 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at -15.24 7.62 0)
-					(length 2.54)
-					(name "DATA_OUT"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 -2.54 0)
-					(length 2.54)
-					(name "DAT1"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -15.24 17.78 0)
-					(length 2.54)
-					(name "CARD_DETECT"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "CD1"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -15.24 15.24 0)
-					(length 2.54)
-					(name "CARD_DETECT1"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "CD2"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -15.24 -20.32 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "MT1"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -15.24 -17.78 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "MT2"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Adafruit SDIO microSD-eagle-import:RESISTOR_4PACK"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.016 1.016)
-						(thickness 0.2032)
-						(bold yes)
-					)
-				)
-			)
-			(property "Footprint" "Adafruit SDIO microSD:RESPACK_4X0603"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor Packs (4 resistors)\n\n4 x 0603\n\n• 10K 1/16W - Digikey: YC164J-10KCT-ND"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "RESISTOR_4PACK_1_0"
-				(polyline
-					(pts
-						(xy -2.54 1.27) (xy 2.54 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy 2.54 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -1.27) (xy -2.54 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(symbol "RESISTOR_4PACK_2_0"
-				(polyline
-					(pts
-						(xy -2.54 1.27) (xy 2.54 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy 2.54 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -1.27) (xy -2.54 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(symbol "RESISTOR_4PACK_3_0"
-				(polyline
-					(pts
-						(xy -2.54 1.27) (xy 2.54 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy 2.54 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -1.27) (xy -2.54 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(symbol "RESISTOR_4PACK_4_0"
-				(polyline
-					(pts
-						(xy -2.54 1.27) (xy 2.54 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy 2.54 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -1.27) (xy -2.54 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector_Generic:Conn_01x03"
 			(pin_names
 				(offset 1.016)
@@ -3895,6 +2239,231 @@
 						)
 					)
 					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "New_Library:sd_card_9pin"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "sd_card_9pinr"
+				(at 27.686 -4.826 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Symbol:9-pin-SD"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "sd_card_9pin_1_1"
+				(pin power_in line
+					(at 0 12.7 0)
+					(length 2.54)
+					(name "3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 10.16 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 7.62 0)
+					(length 2.54)
+					(name "CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 0 5.08 0)
+					(length 2.54)
+					(name "DAT0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 0 2.54 0)
+					(length 2.54)
+					(name "CMD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 0 0 0)
+					(length 2.54)
+					(name "DAT3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 0 -2.54 0)
+					(length 2.54)
+					(name "DAT1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 0 -5.08 0)
+					(length 2.54)
+					(name "DAT2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 0)
+					(length 2.54)
+					(name "DET"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6444,6 +5013,18 @@
 		(uuid "81b920d3-9e02-470c-ad5b-2f9b5ee14f4c")
 	)
 	(rectangle
+		(start 46.99 226.06)
+		(end 120.65 278.13)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8653247b-7556-4beb-ac6d-1e4945799fd7")
+	)
+	(rectangle
 		(start 17.78 129.54)
 		(end 111.76 191.77)
 		(stroke
@@ -6511,6 +5092,16 @@
 			(justify left)
 		)
 		(uuid "09d7a00f-ca41-4556-bf31-1017438ade59")
+	)
+	(text "Adafruit SDIO microSD"
+		(exclude_from_sim no)
+		(at 58.674 276.606 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0b368d40-73cf-40dc-b347-4d7422dfb4cb")
 	)
 	(text "Power Supply"
 		(exclude_from_sim no)
@@ -6625,17 +5216,6 @@
 		)
 		(uuid "b0c9a1be-73ee-4795-ba41-c9c69e3273df")
 	)
-	(text "External Connectors"
-		(exclude_from_sim no)
-		(at 236.728 81.026 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c413a940-b9da-48d7-bed5-2fcc72e97110")
-	)
 	(text "Are these resistors needed given the\nresistors for the logic level shifter?"
 		(exclude_from_sim no)
 		(at 209.804 234.188 0)
@@ -6738,12 +5318,6 @@
 		(uuid "2d2f9a51-44e2-498f-a8b4-4bb5cdc61d5f")
 	)
 	(junction
-		(at 82.55 246.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "35da4856-6f65-4770-867d-c59a2340e143")
-	)
-	(junction
 		(at 92.71 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6768,22 +5342,10 @@
 		(uuid "426788e5-72cd-4334-9171-5ad5cf03fa27")
 	)
 	(junction
-		(at 72.39 246.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "476a07d2-5bf1-46c4-9398-dee730293b5f")
-	)
-	(junction
 		(at 44.45 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4f102c76-45c0-4508-b44b-8a715afe867f")
-	)
-	(junction
-		(at 72.39 248.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5da4955d-ad30-411e-a9a1-963b920e2a22")
 	)
 	(junction
 		(at 179.07 69.85)
@@ -6796,12 +5358,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "62cd644b-6047-4bf0-a8ae-ccb2e513511d")
-	)
-	(junction
-		(at 72.39 241.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "685e2c98-c97c-41d8-a197-bf92a7fca908")
 	)
 	(junction
 		(at 231.14 238.76)
@@ -6864,12 +5420,6 @@
 		(uuid "8a083085-c7b6-4297-a474-831a62dd3f00")
 	)
 	(junction
-		(at 110.49 266.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "97298fff-ddf8-4b9a-9058-da65b407a952")
-	)
-	(junction
 		(at 134.62 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6918,22 +5468,10 @@
 		(uuid "c47b3e59-6dda-4e23-8df8-3723c647eda9")
 	)
 	(junction
-		(at 82.55 228.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c66a0dff-1ab6-4f59-969e-7c146adc49ea")
-	)
-	(junction
 		(at 181.61 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c6a7fea5-70b1-418e-b6b3-ed28fcf83f61")
-	)
-	(junction
-		(at 72.39 228.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c91a3725-222a-41b4-9e6c-fb0f42b3cd67")
 	)
 	(junction
 		(at 184.15 69.85)
@@ -6948,22 +5486,10 @@
 		(uuid "d3b0965c-49ea-48f1-a644-fb04a98cd855")
 	)
 	(junction
-		(at 72.39 243.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d7449401-87b7-4b82-8edf-04c1eefa1014")
-	)
-	(junction
 		(at 212.09 238.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d8ed0229-e0ec-410a-925b-adf1d017f1ed")
-	)
-	(junction
-		(at 72.39 238.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dd42c68f-752f-473f-8832-2029bffa5c07")
 	)
 	(junction
 		(at 90.17 177.8)
@@ -7012,6 +5538,14 @@
 		(uuid "1078e438-d37f-4401-923b-720702881d8a")
 	)
 	(no_connect
+		(at 81.28 259.08)
+		(uuid "172362a1-c378-40a0-ba5c-05a7c3645d73")
+	)
+	(no_connect
+		(at 81.28 254)
+		(uuid "4e8292d2-c7df-43ce-82ce-b94df6125c62")
+	)
+	(no_connect
 		(at 243.84 251.46)
 		(uuid "587bb92d-1f76-4f3c-afbf-55ca882cf1c5")
 	)
@@ -7026,6 +5560,10 @@
 	(no_connect
 		(at 210.82 151.13)
 		(uuid "8520e9ed-9c72-47e3-a047-e9f3dbacf608")
+	)
+	(no_connect
+		(at 81.28 256.54)
+		(uuid "961c97f3-9ff0-4d1b-959a-58f82eac8f9d")
 	)
 	(no_connect
 		(at 210.82 138.43)
@@ -7129,16 +5667,6 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 251.46) (xy 72.39 248.92)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "06c507e4-3860-4477-87f7-049051590aa4")
-	)
-	(wire
-		(pts
 			(xy 29.21 140.97) (xy 33.02 140.97)
 		)
 		(stroke
@@ -7156,16 +5684,6 @@
 			(type default)
 		)
 		(uuid "08a6a7dc-a6dd-433e-85fc-4857b4694a66")
-	)
-	(wire
-		(pts
-			(xy 34.29 238.76) (xy 52.07 238.76)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "08e22d5e-b508-46b4-818a-3689432264c8")
 	)
 	(wire
 		(pts
@@ -7259,26 +5777,6 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 241.3) (xy 110.49 241.3)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "0e8c4f16-552e-478e-9905-7ac85b618526")
-	)
-	(wire
-		(pts
-			(xy 34.29 256.54) (xy 52.07 256.54)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "0ff3e22a-8f7f-4daf-abaf-c26aec9bf40a")
-	)
-	(wire
-		(pts
 			(xy 58.42 104.14) (xy 66.04 104.14)
 		)
 		(stroke
@@ -7289,6 +5787,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 243.84) (xy 81.28 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "122143cb-265d-4199-bf15-5ee3971ad818")
+	)
+	(wire
+		(pts
 			(xy 90.17 142.24) (xy 90.17 140.97)
 		)
 		(stroke
@@ -7296,16 +5804,6 @@
 			(type default)
 		)
 		(uuid "13b28a4c-d572-490d-8091-7166ee886078")
-	)
-	(wire
-		(pts
-			(xy 110.49 259.08) (xy 87.63 259.08)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "13fab462-5d7b-463b-8572-79c4ddece904")
 	)
 	(wire
 		(pts
@@ -7439,16 +5937,6 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 241.3) (xy 52.07 241.3)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "20ab5135-c269-4e78-93f6-6369fdce204b")
-	)
-	(wire
-		(pts
 			(xy 168.91 138.43) (xy 175.26 138.43)
 		)
 		(stroke
@@ -7486,6 +5974,16 @@
 			(type default)
 		)
 		(uuid "21f6a9d6-37e6-4fd7-8e73-4e1f26a99153")
+	)
+	(wire
+		(pts
+			(xy 74.93 241.3) (xy 81.28 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "226af35a-bdbd-4fd6-b621-432fcff5e7a1")
 	)
 	(wire
 		(pts
@@ -7719,16 +6217,6 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 243.84) (xy 72.39 241.3)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "337a7020-2c55-46a7-b524-9be7566605d7")
-	)
-	(wire
-		(pts
 			(xy 245.11 257.81) (xy 245.11 259.08)
 		)
 		(stroke
@@ -7776,16 +6264,6 @@
 			(type default)
 		)
 		(uuid "39c65f39-d7b9-4ac8-9c34-e792a57ece90")
-	)
-	(wire
-		(pts
-			(xy 110.49 266.7) (xy 110.49 274.32)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "3a1cb1a4-d3ff-4deb-b9c4-989715994590")
 	)
 	(wire
 		(pts
@@ -7909,16 +6387,6 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 246.38) (xy 110.49 246.38)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "464a903a-c1dd-410b-82b7-e428503d57ce")
-	)
-	(wire
-		(pts
 			(xy 326.39 220.98) (xy 326.39 231.14)
 		)
 		(stroke
@@ -7996,16 +6464,6 @@
 			(type default)
 		)
 		(uuid "4cdc0e0b-610c-4b41-8ac2-c006995d8411")
-	)
-	(wire
-		(pts
-			(xy 34.29 246.38) (xy 52.07 246.38)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "4dbc2a58-fbb1-4c0c-a80e-6ed8c76c0b8b")
 	)
 	(wire
 		(pts
@@ -8099,16 +6557,6 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 254) (xy 52.07 254)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "54a64ce9-8961-4eb8-a5a2-5587d9e8de97")
-	)
-	(wire
-		(pts
 			(xy 173.99 69.85) (xy 179.07 69.85)
 		)
 		(stroke
@@ -8189,13 +6637,13 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 248.92) (xy 34.29 248.92)
+			(xy 74.93 238.76) (xy 81.28 238.76)
 		)
 		(stroke
-			(width 0.1524)
-			(type solid)
+			(width 0)
+			(type default)
 		)
-		(uuid "5c17ed50-cec8-423b-ba62-5dc904b31d41")
+		(uuid "5c7ac478-20f5-45be-ac78-963f587c2314")
 	)
 	(wire
 		(pts
@@ -8299,16 +6747,6 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 259.08) (xy 52.07 259.08)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "62570ab9-feb5-450f-ad52-b929bcd08267")
-	)
-	(wire
-		(pts
 			(xy 21.59 151.13) (xy 21.59 148.59)
 		)
 		(stroke
@@ -8316,16 +6754,6 @@
 			(type default)
 		)
 		(uuid "62bab885-1389-42b5-8b91-ab4df8876448")
-	)
-	(wire
-		(pts
-			(xy 80.01 246.38) (xy 82.55 246.38)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "63957432-c51b-4091-8c58-a9cb035879d5")
 	)
 	(wire
 		(pts
@@ -8346,16 +6774,6 @@
 			(type default)
 		)
 		(uuid "648c1de6-0439-4a22-823e-475190de8bde")
-	)
-	(wire
-		(pts
-			(xy 82.55 248.92) (xy 110.49 248.92)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "666c15cf-43d7-48a8-9ad8-7cffc6dbc15c")
 	)
 	(wire
 		(pts
@@ -8589,16 +7007,6 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 251.46) (xy 110.49 251.46)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "7f0b3fb3-a94d-44f9-85c7-878497f3ddf3")
-	)
-	(wire
-		(pts
 			(xy 383.54 190.5) (xy 379.73 190.5)
 		)
 		(stroke
@@ -8679,16 +7087,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 256.54) (xy 87.63 256.54)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "8a57ab6a-435f-4783-9edc-69f9008106f4")
-	)
-	(wire
-		(pts
 			(xy 90.17 170.18) (xy 92.71 170.18)
 		)
 		(stroke
@@ -8716,16 +7114,6 @@
 			(type default)
 		)
 		(uuid "8e55254c-c34e-4ced-90f0-9c8fee505fb1")
-	)
-	(wire
-		(pts
-			(xy 82.55 228.6) (xy 80.01 228.6)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "8ee6da18-afd9-4538-86ae-f9578dea6eb3")
 	)
 	(wire
 		(pts
@@ -8789,16 +7177,6 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 251.46) (xy 52.07 251.46)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "945a6882-5559-4b36-abc0-bf999301537d")
-	)
-	(wire
-		(pts
 			(xy 378.46 87.63) (xy 372.11 87.63)
 		)
 		(stroke
@@ -8839,16 +7217,6 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 248.92) (xy 72.39 246.38)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "993aaf36-e0cd-4d70-a683-03b0d55b660d")
-	)
-	(wire
-		(pts
 			(xy 90.17 147.32) (xy 90.17 148.59)
 		)
 		(stroke
@@ -8876,6 +7244,16 @@
 			(type default)
 		)
 		(uuid "9b158ee1-707a-4766-9fa2-8ec7424dacd7")
+	)
+	(wire
+		(pts
+			(xy 68.58 248.92) (xy 81.28 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c2beb48-40e3-43f5-abc4-55e3b990a27c")
 	)
 	(wire
 		(pts
@@ -8949,16 +7327,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 243.84) (xy 82.55 243.84)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "a0aaae1a-ec57-4ec7-a211-992c8b41a669")
-	)
-	(wire
-		(pts
 			(xy 92.71 40.64) (xy 92.71 43.18)
 		)
 		(stroke
@@ -9016,16 +7384,6 @@
 			(type default)
 		)
 		(uuid "a383285a-1136-4dca-a100-8b5cc71eedbb")
-	)
-	(wire
-		(pts
-			(xy 72.39 241.3) (xy 72.39 238.76)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "a3ab276f-832f-472d-8ae9-6068a10a19e3")
 	)
 	(wire
 		(pts
@@ -9126,26 +7484,6 @@
 			(type default)
 		)
 		(uuid "a71f1203-4978-4a8a-a30a-f672ef7ce8e5")
-	)
-	(wire
-		(pts
-			(xy 52.07 243.84) (xy 34.29 243.84)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "a785e680-3e5a-4b2c-a2d6-b9e29e2dff27")
-	)
-	(wire
-		(pts
-			(xy 110.49 264.16) (xy 110.49 266.7)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "a7e8d68d-4057-41bc-9bc5-84192d04eb84")
 	)
 	(wire
 		(pts
@@ -9329,16 +7667,6 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 238.76) (xy 72.39 228.6)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "b5d87fb9-9188-41f7-a3be-65cbc4cf22e5")
-	)
-	(wire
-		(pts
 			(xy 217.17 123.19) (xy 210.82 123.19)
 		)
 		(stroke
@@ -9509,16 +7837,6 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 228.6) (xy 72.39 220.98)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "c58751a4-2a67-488d-b091-db62c3fdd5a8")
-	)
-	(wire
-		(pts
 			(xy 217.17 143.51) (xy 210.82 143.51)
 		)
 		(stroke
@@ -9576,16 +7894,6 @@
 			(type default)
 		)
 		(uuid "c7b830c5-4b18-43f4-af87-1da0e56807f9")
-	)
-	(wire
-		(pts
-			(xy 110.49 238.76) (xy 82.55 238.76)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "c81ae9ad-fe06-4140-9572-a540f1480d89")
 	)
 	(wire
 		(pts
@@ -9716,16 +8024,6 @@
 			(type default)
 		)
 		(uuid "d8f74041-28ae-4f39-8d4a-c5ac789ee72d")
-	)
-	(wire
-		(pts
-			(xy 110.49 228.6) (xy 82.55 228.6)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "d9a0b892-36c2-47cb-93f7-580cc0f853fb")
 	)
 	(wire
 		(pts
@@ -9926,6 +8224,16 @@
 			(type default)
 		)
 		(uuid "e21a9f0b-d5d0-4fd8-91c7-cc46244e2863")
+	)
+	(wire
+		(pts
+			(xy 68.58 246.38) (xy 81.28 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3375971-b88d-44af-a6f9-0196c156cc8c")
 	)
 	(wire
 		(pts
@@ -10149,16 +8457,6 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 246.38) (xy 72.39 243.84)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "f21571e7-1716-4bce-8d3f-9f5c4ad71f9b")
-	)
-	(wire
-		(pts
 			(xy 179.07 69.85) (xy 181.61 69.85)
 		)
 		(stroke
@@ -10246,6 +8544,16 @@
 			(type default)
 		)
 		(uuid "f524ddfc-0095-48a1-b14b-dfae71631ccb")
+	)
+	(wire
+		(pts
+			(xy 68.58 251.46) (xy 81.28 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5cc6dc4-b1bc-49db-a29f-9f02aaaab78c")
 	)
 	(wire
 		(pts
@@ -10537,6 +8845,16 @@
 		)
 		(uuid "2e6f43c7-fa71-4bd0-88de-9e375383f34f")
 	)
+	(label "SD_MISO"
+		(at 68.58 246.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2f40453a-d35f-45d8-83f5-c335f3cb2016")
+	)
 	(label "A1_GND"
 		(at 346.71 200.66 270)
 		(effects
@@ -10677,6 +8995,16 @@
 		)
 		(uuid "44ce247f-1310-4a15-a8df-22e15f55a046")
 	)
+	(label "SD_CS"
+		(at 68.58 251.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4ae6f0ae-4307-48f2-9166-1d4f2f0c4816")
+	)
 	(label "A0_GND"
 		(at 33.02 148.59 0)
 		(effects
@@ -10707,6 +9035,16 @@
 		)
 		(uuid "52b9902f-ab95-4954-bb1b-1878fa636fd4")
 	)
+	(label "SD_MOSI"
+		(at 68.58 248.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "52d888f6-4f1a-4f68-9b00-bc7811f91e8e")
+	)
 	(label "A2"
 		(at 217.17 143.51 0)
 		(effects
@@ -10736,6 +9074,16 @@
 			(justify left bottom)
 		)
 		(uuid "5ba90ddd-c6ff-4ed5-a6d6-e6e7ce092e1f")
+	)
+	(label ""
+		(at 78.74 237.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "61653d73-4a39-44ad-a63e-4894eda80bad")
 	)
 	(label "A7"
 		(at 90.17 163.83 90)
@@ -10816,6 +9164,16 @@
 			(justify right bottom)
 		)
 		(uuid "7cf4227a-53db-4eac-bbd1-d4fe6d3f4778")
+	)
+	(label ""
+		(at 82.55 237.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7dba5a37-adc0-455d-8c1e-0fb7c639e3fb")
 	)
 	(label "SD_MOSI"
 		(at 217.17 128.27 0)
@@ -11086,6 +9444,16 @@
 			(justify left bottom)
 		)
 		(uuid "b0b8674f-aab5-4975-b720-1e0cb6e4aaa6")
+	)
+	(label "SD_SCK"
+		(at 68.58 243.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b0cb2030-1e1a-4aa2-8902-476b24b1ea36")
 	)
 	(label "GPS(SDA{slash}TX)"
 		(at 168.91 140.97 180)
@@ -11447,342 +9815,6 @@
 		)
 		(uuid "fee95ab1-8d91-4858-b25c-814464ac3b31")
 	)
-	(global_label "CS"
-		(shape bidirectional)
-		(at 34.29 251.46 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "30543a7f-2e17-463a-b3df-c47a5f830202")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.7341 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "SCLK"
-		(shape bidirectional)
-		(at 87.63 243.84 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "33534b07-eaef-4841-8555-ee7180a70d7a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.3262 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "CARDDET"
-		(shape bidirectional)
-		(at 34.29 259.08 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "3cf7dae8-a1d4-447f-9693-e0229048f57b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 46.4238 259.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "DI"
-		(shape bidirectional)
-		(at 87.63 241.3 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "607979bd-b861-4ee8-a5c2-a012c4ebbf35")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 93.4815 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "DAT2"
-		(shape bidirectional)
-		(at 34.29 256.54 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "8da03b1f-9865-401d-bee1-ffac181758f6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 42.7492 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "DO"
-		(shape bidirectional)
-		(at 87.63 238.76 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "b23f5c24-34d8-4aa4-9b81-75772380f991")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 94.1927 238.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "DO"
-		(shape bidirectional)
-		(at 34.29 246.38 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "b3d9665a-4638-4170-969a-aa0e2e7e972a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.8527 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "DAT1"
-		(shape bidirectional)
-		(at 34.29 254 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "cdf0deff-08a1-41f3-94be-73e532f7e5fb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 42.7492 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "CARDDET"
-		(shape bidirectional)
-		(at 87.63 228.6 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "d317fbe9-eefb-441e-840c-a090a6072d9a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 99.7638 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "DI"
-		(shape bidirectional)
-		(at 34.29 248.92 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "d862e15f-89de-4f6e-822f-cea47a0832e3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.1415 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "DAT1"
-		(shape bidirectional)
-		(at 87.63 248.92 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "de572ad0-b2a5-46d7-9055-9e08e6168be0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.0892 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "SCLK"
-		(shape bidirectional)
-		(at 34.29 243.84 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "e98cb89b-4ea5-44bb-9f9f-51efd3b1ca99")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 42.9862 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "CS"
-		(shape bidirectional)
-		(at 87.63 246.38 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "f390d02e-ba79-4267-a43d-d4565748c1f8")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 94.0741 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "DAT2"
-		(shape bidirectional)
-		(at 87.63 251.46 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "f7e9783c-3857-44fd-9ec1-65334a34a4b7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.0892 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 21.59 173.99 0)
@@ -11938,84 +9970,6 @@
 			(project "telemetry"
 				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
 					(reference "#PWR031")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:3.3V")
-		(at 72.39 218.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "02ed6a26-4f7f-4ab1-9a93-9c48e0aedcda")
-		(property "Reference" "#U$018"
-			(at 72.39 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3.3V"
-			(at 70.866 217.424 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.0795)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 72.39 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 72.39 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 72.39 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9ec89892-5fb2-4f35-a73c-cc4bfd43b964")
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "#U$018")
 					(unit 1)
 				)
 			)
@@ -12273,105 +10227,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:RESISTOR_4PACK")
-		(at 77.47 243.84 0)
-		(unit 4)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "07d03be5-3b3f-4a6b-8ac7-b0b9b077e888")
-		(property "Reference" "R23"
-			(at 77.47 241.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.0795)
-				)
-			)
-		)
-		(property "Value" "47K"
-			(at 77.47 243.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 0.8636)
-					(thickness 0.2032)
-					(bold yes)
-				)
-			)
-		)
-		(property "Footprint" "Adafruit SDIO microSD:RESPACK_4X0603"
-			(at 77.47 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 77.47 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "94bc8b2c-85aa-4656-912b-dcc85fda5925")
-		)
-		(pin "2"
-			(uuid "7aff7911-4e9d-4f69-afc5-5e7dee8c1fdc")
-		)
-		(pin "1"
-			(uuid "2bdf6763-0c9d-4501-84c9-92b86d2a68e8")
-		)
-		(pin "6"
-			(uuid "40bc5dad-7dc4-4da5-8d6d-d139080b8254")
-		)
-		(pin "4"
-			(uuid "08ee6ffd-c725-473a-8494-44a831609bd4")
-		)
-		(pin "8"
-			(uuid "d2041967-43d2-4024-83cf-dd9230390213")
-		)
-		(pin "3"
-			(uuid "4e2f6e8d-1434-4585-add1-78c4c7cff42c")
-		)
-		(pin "5"
-			(uuid "3158b44c-8077-423f-b0dc-d841dc839206")
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "R23")
-					(unit 4)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 294.64 184.15 0)
 		(unit 1)
@@ -12608,184 +10463,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:CAP_CERAMIC0805-NOOUTLINE")
-		(at 46.99 208.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0d0ff714-e3e9-40b4-8cbc-f776158ebbb6")
-		(property "Reference" "C19"
-			(at 44.7 207.03 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.0795)
-				)
-			)
-		)
-		(property "Value" "10uF"
-			(at 49.29 207.03 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.0795)
-				)
-			)
-		)
-		(property "Footprint" "Adafruit SDIO microSD:0805-NO"
-			(at 46.99 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 46.99 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 46.99 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d3ac37ce-c6b0-43dd-b175-5bf07ab9a419")
-		)
-		(pin "2"
-			(uuid "55408dc8-f9f9-454c-9edc-7c9bdd36f487")
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "C19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:RESISTOR_4PACK")
-		(at 77.47 251.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0d666bfd-d427-4aa2-8157-588db0fbacd2")
-		(property "Reference" "R23"
-			(at 77.47 248.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.0795)
-				)
-			)
-		)
-		(property "Value" "47K"
-			(at 77.47 251.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 0.8636)
-					(thickness 0.2032)
-					(bold yes)
-				)
-			)
-		)
-		(property "Footprint" "Adafruit SDIO microSD:RESPACK_4X0603"
-			(at 77.47 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 77.47 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "575b17d4-59a0-4558-9f4a-70ceb761718b")
-		)
-		(pin "1"
-			(uuid "a9df4c27-f938-4931-a74c-7209706acb06")
-		)
-		(pin "3"
-			(uuid "6a38764f-31b1-4b30-a80e-4f545f8f2710")
-		)
-		(pin "8"
-			(uuid "a0be91e3-b661-4e64-919b-801050646407")
-		)
-		(pin "6"
-			(uuid "8a1cf69f-bd2e-4284-88b0-20b71a0aa48a")
-		)
-		(pin "7"
-			(uuid "6250fe78-604a-459c-92d7-a985d59d5fd4")
-		)
-		(pin "5"
-			(uuid "19e4c443-54a4-4de1-983b-27cceba07385")
-		)
-		(pin "4"
-			(uuid "336eccb7-d17d-41dd-9525-2997e17444d1")
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "R23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Regulator_Linear:TLV76133DCY")
 		(at 123.19 33.02 0)
 		(unit 1)
@@ -12953,84 +10630,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:GND")
-		(at 87.63 261.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1577bb6a-336e-4480-840a-e0256792cd7b")
-		(property "Reference" "#GND014"
-			(at 87.63 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 85.09 264.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 87.63 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 87.63 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "be2e549f-48cc-4f38-9fe4-f00dbe518e97")
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "#GND014")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_01x06")
 		(at 346.71 118.11 0)
 		(unit 1)
@@ -13122,8 +10721,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:RESISTOR_4PACK")
-		(at 77.47 228.6 0)
+		(lib_id "power:GND")
+		(at 74.93 241.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13131,31 +10730,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1c88a50a-61f7-4f89-8136-a5339db70d8a")
-		(property "Reference" "R7"
-			(at 77.47 226.06 0)
+		(fields_autoplaced yes)
+		(uuid "188ecb91-0afc-460e-88d8-15f674edfb55")
+		(property "Reference" "#PWR025"
+			(at 74.93 247.65 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.0795)
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "47K"
-			(at 77.47 228.6 0)
+		(property "Value" "GND"
+			(at 74.93 246.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.016 0.8636)
-					(thickness 0.2032)
-					(bold yes)
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Adafruit SDIO microSD:RESPACK_4X0603"
-			(at 77.47 228.6 0)
+		(property "Footprint" ""
+			(at 74.93 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13166,7 +10765,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 228.6 0)
+			(at 74.93 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13176,8 +10775,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 77.47 228.6 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 74.93 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13186,35 +10785,14 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "f03a53df-9fde-4fe6-800b-219cf171753d")
 		)
 		(pin "1"
-			(uuid "9e98683c-b7f6-4153-aa37-bf6c9e4ee63e")
-		)
-		(pin "5"
-			(uuid "142b9b2c-a127-4001-841f-29a42c01246c")
-		)
-		(pin "8"
-			(uuid "74ca8e4c-9fe0-4987-b4f2-10edca947503")
-		)
-		(pin "2"
-			(uuid "bbde8578-7c03-4830-88fe-5fd4ae6b4a18")
-		)
-		(pin "6"
-			(uuid "2d75835c-0a1d-4383-b69b-c72ff40f22ff")
-		)
-		(pin "7"
-			(uuid "414112e8-466c-41f7-a798-f11fb7320206")
-		)
-		(pin "4"
-			(uuid "9c0bb1f1-355a-436d-b4bc-a67834c773e7")
+			(uuid "05eceb4f-969a-4d7f-83f8-9d4d1038af90")
 		)
 		(instances
 			(project "telemetry"
 				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "R7")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -13294,105 +10872,6 @@
 				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
 					(reference "#PWR029")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:RESISTOR_4PACK")
-		(at 77.47 241.3 0)
-		(unit 3)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1d3894c6-355b-4e0c-a719-70fcdadcae42")
-		(property "Reference" "R23"
-			(at 77.47 238.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.0795)
-				)
-			)
-		)
-		(property "Value" "47K"
-			(at 77.47 241.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 0.8636)
-					(thickness 0.2032)
-					(bold yes)
-				)
-			)
-		)
-		(property "Footprint" "Adafruit SDIO microSD:RESPACK_4X0603"
-			(at 77.47 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 77.47 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "8"
-			(uuid "88580d00-a281-4964-8b8e-658cd7ab5ccb")
-		)
-		(pin "2"
-			(uuid "fe11c329-3c6c-4766-951a-b292b227c33a")
-		)
-		(pin "1"
-			(uuid "41390b15-c63e-44c4-b5ae-ec9da155c741")
-		)
-		(pin "3"
-			(uuid "c756ccd5-94e8-40a2-8ee0-d6e4839c645a")
-		)
-		(pin "5"
-			(uuid "875d95e1-3a64-42fd-8a81-ed0f4529dfec")
-		)
-		(pin "7"
-			(uuid "71b47911-cfb5-43ce-8fa7-11c8d1e8cb64")
-		)
-		(pin "6"
-			(uuid "b921cb8b-e67c-4bce-819e-c03d6dab242d")
-		)
-		(pin "4"
-			(uuid "bdbd0376-99a0-42de-bd29-eee102b9a9ca")
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "R23")
-					(unit 3)
 				)
 			)
 		)
@@ -13798,84 +11277,6 @@
 			(project "telemetry"
 				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
 					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:GND")
-		(at 54.61 213.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "21ec232e-0583-47b0-80b3-06519f40f011")
-		(property "Reference" "#GND012"
-			(at 54.61 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 52.07 215.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 54.61 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 54.61 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 54.61 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2a776b3f-fcc2-4de4-8411-3f9a1e7560ce")
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "#GND012")
 					(unit 1)
 				)
 			)
@@ -14370,84 +11771,6 @@
 			(project "telemetry"
 				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
 					(reference "#PWR065")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:3.3V")
-		(at 46.99 200.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3296ca2b-3b72-4a0d-bc2b-48f9c2124c25")
-		(property "Reference" "#U$016"
-			(at 46.99 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3.3V"
-			(at 45.466 199.644 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.0795)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 46.99 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 46.99 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 46.99 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8e9df176-cef1-49a7-96ec-a368bee362ac")
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "#U$016")
 					(unit 1)
 				)
 			)
@@ -16626,85 +13949,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:CAP_CERAMIC0603_NO")
-		(at 54.61 208.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "65a4e8b8-216a-4692-b055-d96a1c7bf1b2")
-		(property "Reference" "C20"
-			(at 52.32 207.03 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.0795)
-				)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 56.91 207.03 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.0795)
-				)
-			)
-		)
-		(property "Footprint" "Adafruit SDIO microSD:0603-NO"
-			(at 54.61 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 54.61 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 54.61 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f12e6ac7-45e0-4ddf-b494-25460df5effd")
-		)
-		(pin "2"
-			(uuid "1829138d-a918-4e2c-a0ea-69e283fe765f")
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "C20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 175.26 105.41 270)
 		(unit 1)
@@ -17114,216 +14358,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:RESISTOR_4PACK")
-		(at 77.47 248.92 0)
-		(unit 2)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6dfe704f-c5a8-4100-b5b2-1bc586e2e4c5")
-		(property "Reference" "R7"
-			(at 77.47 246.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.0795)
-				)
-			)
-		)
-		(property "Value" "47K"
-			(at 77.47 248.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 0.8636)
-					(thickness 0.2032)
-					(bold yes)
-				)
-			)
-		)
-		(property "Footprint" "Adafruit SDIO microSD:RESPACK_4X0603"
-			(at 77.47 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 77.47 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "e6999ce4-6b82-47b8-a790-ffc5b19d3e27")
-		)
-		(pin "7"
-			(uuid "92774567-ab63-4b73-9bdc-1e4c2f0e61eb")
-		)
-		(pin "3"
-			(uuid "2ef7d39a-441f-4757-b078-48d733242c8d")
-		)
-		(pin "8"
-			(uuid "6310acc8-bdaa-42a2-b5bc-7a0b0171db8c")
-		)
-		(pin "6"
-			(uuid "df066921-c569-413a-bd42-fe654a06a1ce")
-		)
-		(pin "1"
-			(uuid "e65688c4-206e-46d7-ac60-ca5d0990752b")
-		)
-		(pin "2"
-			(uuid "95ef2fb8-4332-4460-8e35-1eb4dba8035b")
-		)
-		(pin "5"
-			(uuid "cd421c21-4ce9-49da-9e8a-f9eb80089f26")
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "R7")
-					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:MICROSD")
-		(at 125.73 246.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "74044789-9876-43a9-a888-ce27cb763fad")
-		(property "Reference" "X3"
-			(at 113.03 223.774 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.0795)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "microSD"
-			(at 113.03 225.552 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.0795)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "Adafruit SDIO microSD:MICROSD"
-			(at 125.73 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 125.73 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 125.73 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "3e5bb554-e058-4304-ac3b-d57a2979f91a")
-		)
-		(pin "MT1"
-			(uuid "d359d7be-3afb-4114-9397-b2aa229ca203")
-		)
-		(pin "5"
-			(uuid "ca87a7b5-16d8-4d55-b125-c3af2692551c")
-		)
-		(pin "CD2"
-			(uuid "8eeaeeee-e01f-4baf-b9cd-2ed836608cee")
-		)
-		(pin "8"
-			(uuid "5008b596-3f2a-4974-bc41-f7676b24ba51")
-		)
-		(pin "1"
-			(uuid "4842675c-429a-4b77-9696-af1b35fe53ad")
-		)
-		(pin "MT2"
-			(uuid "4980f502-3b9e-45a6-9ed8-97d27f43f6f2")
-		)
-		(pin "CD1"
-			(uuid "c317f6f9-8d90-4ebf-a29f-4512f0588ae4")
-		)
-		(pin "7"
-			(uuid "0ae11e69-1c87-4bc6-ae07-1790a7e96447")
-		)
-		(pin "3"
-			(uuid "b8a76074-e621-4f85-b305-5af74ed290f5")
-		)
-		(pin "2"
-			(uuid "c1decc94-8070-4c1e-a7b8-be2906d62e1a")
-		)
-		(pin "6"
-			(uuid "b8ab6b2d-43a1-4406-90e2-86b62be0c629")
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "X3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+12V")
 		(at 332.74 33.02 0)
 		(unit 1)
@@ -17636,84 +14670,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:3.3V")
-		(at 87.63 254 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7cdd88c8-bc6e-4af2-8867-f99a765c5c74")
-		(property "Reference" "#U$019"
-			(at 87.63 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3.3V"
-			(at 86.106 252.984 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.0795)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 87.63 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 87.63 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e499ee99-0023-438d-a2ec-1e1bed8cb5f3")
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "#U$019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 134.62 30.48 0)
 		(unit 1)
@@ -17864,285 +14820,6 @@
 			(project "telemetry"
 				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
 					(reference "#PWR043")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:RESISTOR_4PACK")
-		(at 77.47 238.76 0)
-		(unit 3)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8c0e7023-fe55-4ccd-bf21-b985624d8e12")
-		(property "Reference" "R7"
-			(at 77.47 236.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.0795)
-				)
-			)
-		)
-		(property "Value" "47K"
-			(at 77.47 238.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 0.8636)
-					(thickness 0.2032)
-					(bold yes)
-				)
-			)
-		)
-		(property "Footprint" "Adafruit SDIO microSD:RESPACK_4X0603"
-			(at 77.47 238.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 238.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 77.47 238.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "8"
-			(uuid "c116e01e-bba3-4a0c-8e16-12caf97c424e")
-		)
-		(pin "2"
-			(uuid "1f72102c-f900-4aa1-a124-0ca8e46143f5")
-		)
-		(pin "1"
-			(uuid "cf197b90-3fed-4615-8950-9bf43d1682b1")
-		)
-		(pin "5"
-			(uuid "5834bdc7-27bc-4991-8065-df2ed7e7ec3c")
-		)
-		(pin "4"
-			(uuid "2f39c8a8-90c1-463d-bb38-8606743b04b9")
-		)
-		(pin "6"
-			(uuid "ea58e393-e06a-42bd-9cd8-45f6cfe17fc6")
-		)
-		(pin "7"
-			(uuid "2ff2abb1-49a9-447a-a906-af6170858c55")
-		)
-		(pin "3"
-			(uuid "421aad72-80bb-42c6-ac17-d824c887b8c0")
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "R7")
-					(unit 3)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:HEADER-1X970MIL")
-		(at 54.61 248.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8e43641b-a16c-43ff-bc5b-65c6cdf7bf1b")
-		(property "Reference" "JP3"
-			(at 50.8 235.585 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "HEADER-1X970MIL"
-			(at 48.26 264.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "Adafruit SDIO microSD:1X09_ROUND_70"
-			(at 54.61 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 54.61 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 54.61 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "a768770e-40a9-4bd0-8e0f-a5cfe7971ff5")
-		)
-		(pin "1"
-			(uuid "19a70897-44aa-4c8a-acba-e432c23b12f2")
-		)
-		(pin "9"
-			(uuid "8e3864d7-7cee-4869-b2b7-388ab6d776c8")
-		)
-		(pin "8"
-			(uuid "f02a529e-0709-46ed-a4c4-bbcc2385fef3")
-		)
-		(pin "5"
-			(uuid "b4a5ae94-25ab-47fd-bebe-241c736a194f")
-		)
-		(pin "3"
-			(uuid "dd8d2f37-9127-437c-86ff-b2f616d40244")
-		)
-		(pin "4"
-			(uuid "8ccea585-49e4-446b-923b-63c8ad5549ac")
-		)
-		(pin "7"
-			(uuid "758b5f0e-aa1e-4fdf-a898-61313555067a")
-		)
-		(pin "2"
-			(uuid "d8b34250-87ba-4954-8097-3bcac877b42e")
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "JP3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:3.3V")
-		(at 34.29 236.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8fa5f259-8fea-453b-89e4-7a914d9231b7")
-		(property "Reference" "#U$015"
-			(at 34.29 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3.3V"
-			(at 32.766 235.204 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.0795)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 34.29 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 34.29 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 34.29 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9e89337e-aba9-4757-b8f2-40dde27058c3")
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "#U$015")
 					(unit 1)
 				)
 			)
@@ -18304,84 +14981,6 @@
 			(project "telemetry"
 				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
 					(reference "J22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:GND")
-		(at 110.49 276.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9ada38de-596d-471d-8368-46bb1295d643")
-		(property "Reference" "#GND015"
-			(at 110.49 276.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 107.95 279.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 110.49 276.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 110.49 276.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 110.49 276.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1c39deb7-313c-42f0-9c3f-6a30eae51cb4")
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "#GND015")
 					(unit 1)
 				)
 			)
@@ -19107,84 +15706,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:3.3V")
-		(at 54.61 200.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "acf0ecce-48ba-47c7-a783-319c24e66c5d")
-		(property "Reference" "#U$017"
-			(at 54.61 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3.3V"
-			(at 53.086 199.644 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.0795)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 54.61 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 54.61 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 54.61 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "825dbbbf-3ae1-4187-b05b-e5c08a500cd0")
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "#U$017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 335.28 111.76 0)
 		(unit 1)
@@ -19652,84 +16173,6 @@
 			(project "telemetry"
 				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
 					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:GND")
-		(at 46.99 213.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bb718772-c787-45bd-8ebd-ddcb1062df76")
-		(property "Reference" "#GND011"
-			(at 46.99 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 44.45 215.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 46.99 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 46.99 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 46.99 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c6a19c3b-f2fb-4d4b-9143-6ba928416ef7")
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "#GND011")
 					(unit 1)
 				)
 			)
@@ -21237,105 +17680,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:RESISTOR_4PACK")
-		(at 77.47 246.38 0)
-		(unit 2)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d63637a1-a40f-42af-9afd-3b2e4f5c865b")
-		(property "Reference" "R23"
-			(at 77.47 243.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.0795)
-				)
-			)
-		)
-		(property "Value" "47K"
-			(at 77.47 246.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 0.8636)
-					(thickness 0.2032)
-					(bold yes)
-				)
-			)
-		)
-		(property "Footprint" "Adafruit SDIO microSD:RESPACK_4X0603"
-			(at 77.47 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 77.47 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "8"
-			(uuid "b7305e1d-6230-489a-822a-6ac060365d7c")
-		)
-		(pin "7"
-			(uuid "5217cd23-6983-419e-8883-7db9c0c3fa25")
-		)
-		(pin "3"
-			(uuid "31bf279b-0482-4c0a-8d44-fed7ea8a6aba")
-		)
-		(pin "2"
-			(uuid "f43747fd-fa94-4828-a077-a60b30b8810f")
-		)
-		(pin "1"
-			(uuid "06a7c8ec-c66a-42fc-aa43-39c3a33e1f70")
-		)
-		(pin "4"
-			(uuid "5aac1653-a072-4c0c-acf4-67ee93f94b03")
-		)
-		(pin "6"
-			(uuid "6934be8f-0fe8-438b-8225-5e4955115a24")
-		)
-		(pin "5"
-			(uuid "6702d9dc-15a5-4756-bdbf-80c14af19343")
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "R23")
-					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 335.28 90.17 0)
 		(unit 1)
@@ -21899,6 +18243,186 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 74.93 238.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e768ddd3-25e1-422d-865d-c3ace7f1cbe2")
+		(property "Reference" "#PWR011"
+			(at 74.93 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 74.93 233.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 74.93 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "22977258-4db4-4dcc-9238-67c47c1181c3")
+		)
+		(instances
+			(project "telemetry"
+				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "New_Library:sd_card_9pin")
+		(at 81.28 251.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e81b01d8-f3c2-4651-acd7-08e491fd9da4")
+		(property "Reference" "sd_card_9pinr1"
+			(at 85.09 248.9199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 81.28 251.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Symbol:9-pin-SD"
+			(at 81.28 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 81.28 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "fc0789eb-f4ea-49da-88d9-60c3cf52a3cc")
+		)
+		(pin "4"
+			(uuid "f6731f9a-036e-445e-b1a1-aad4385d7c74")
+		)
+		(pin "1"
+			(uuid "bea726bd-f088-4be6-8204-e675d05f51ce")
+		)
+		(pin "2"
+			(uuid "cd5f92fa-4b71-4fb9-827d-7bd8059d1d1f")
+		)
+		(pin "8"
+			(uuid "49b39f77-f8eb-4e63-9b91-9051034fb387")
+		)
+		(pin "7"
+			(uuid "3e472467-7243-4823-aab7-fcfa9820c89e")
+		)
+		(pin "6"
+			(uuid "e7c8d21a-4a38-49aa-b8f2-d887f83088bc")
+		)
+		(pin "5"
+			(uuid "76f971e2-ef1a-4a79-b9a1-6d4fd5fb07e6")
+		)
+		(pin "3"
+			(uuid "05d91ccb-d475-4162-92c8-cdcec3fe78d4")
+		)
+		(instances
+			(project "telemetry"
+				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
+					(reference "sd_card_9pinr1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Battery_Cell")
 		(at 245.11 264.16 0)
 		(unit 1)
@@ -22148,84 +18672,6 @@
 			(project "telemetry"
 				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
 					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Adafruit SDIO microSD-eagle-import:GND")
-		(at 62.23 243.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "eeb3cd91-07a2-4ad2-8f43-56f7d768d28a")
-		(property "Reference" "#GND013"
-			(at 62.23 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 59.69 246.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 62.23 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 62.23 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 62.23 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4cd74969-02c7-4ba2-a03a-17f017adf228")
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(reference "#GND013")
 					(unit 1)
 				)
 			)
@@ -23361,52 +19807,6 @@
 				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
 					(reference "J19")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(sheet
-		(at 217.17 194.31)
-		(size 44.45 8.89)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "2277ee3c-0f20-4980-a6dc-3a98eddc1ba7")
-		(property "Sheetname" "Sd card"
-			(at 217.17 193.5984 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Adafruit SDIO microSD_KiCad.kicad_sch"
-			(at 217.17 203.7846 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "telemetry"
-				(path "/da5af672-ed01-447c-a04e-2f8fc75a23d3"
-					(page "2")
 				)
 			)
 		)
